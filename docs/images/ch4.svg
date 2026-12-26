@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-label="同一个坏插件，放进三个环境" fill="none">
+<rect x="0.5" y="0.5" width="959" height="419" rx="16" fill="#fbf6ea" stroke="#ddd0b6" stroke-width="1"/>
+<text x="32" y="46" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="23" fill="#2b2722" font-weight="700">同一个坏插件，放进三个环境</text>
+<text x="32" y="74" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#6d6354">它要用两样东西，只声明了一样。真系统会拒绝没声明的那样</text>
+<rect x="32" y="172" width="220" height="124" rx="10" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
+<rect x="32" y="184" width="4" height="100" rx="2" fill="#b83a2a"/>
+<text x="52" y="204" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#2b2722" font-weight="700">漏声明的插件</text>
+<text x="52" y="230" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">要用 files、registry</text>
+<text x="52" y="254" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">只声明了 files</text>
+<path d="M252 234C290 234 290 144 318 144" stroke="#6d6354" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M318 144L330 144" stroke="#6d6354" stroke-width="2" stroke-linecap="round"/>
+<path d="M323 137L330 144L323 151" stroke="#6d6354" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="338" y="104" width="250" height="80" rx="10" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
+<rect x="338" y="116" width="4" height="56" rx="2" fill="#a9ae9c"/>
+<text x="358" y="136" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#2b2722" font-weight="700">宽松的假环境</text>
+<text x="358" y="162" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">要什么给什么</text>
+<path d="M588 144L624 144" stroke="#6d6354" stroke-width="2" stroke-linecap="round"/>
+<path d="M617 137L624 144L617 151" stroke="#6d6354" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="644" y="138" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#2b2722" font-weight="700">注册了 2 个技能</text>
+<text x="644" y="164" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#b83a2a">测试是绿的，坏的看起来像好的</text>
+<circle cx="912" cy="144" r="13" fill="#b83a2a"/>
+<path d="M906.54 138.54l10.92 10.92M917.46 138.54l-10.92 10.92" stroke="#fffdf8" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M252 234C290 234 290 244 318 244" stroke="#6d6354" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M318 244L330 244" stroke="#6d6354" stroke-width="2" stroke-linecap="round"/>
+<path d="M323 237L330 244L323 251" stroke="#6d6354" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="338" y="204" width="250" height="80" rx="10" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
+<rect x="338" y="216" width="4" height="56" rx="2" fill="#3f4d49"/>
+<text x="358" y="236" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#2b2722" font-weight="700">严格的假环境</text>
+<text x="358" y="262" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">没声明的，拒绝</text>
+<path d="M588 244L624 244" stroke="#6d6354" stroke-width="2" stroke-linecap="round"/>
+<path d="M617 237L624 244L617 251" stroke="#6d6354" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="644" y="238" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#2b2722" font-weight="700">注册了 0 个技能</text>
+<text x="644" y="264" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#6d6354">第一次跑就露馅</text>
+<circle cx="912" cy="244" r="13" fill="#3f4d49"/>
+<path d="M905.994 244.546l4.368 4.368 7.644 -8.736" stroke="#fffdf8" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M252 234C290 234 290 344 318 344" stroke="#6d6354" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M318 344L330 344" stroke="#6d6354" stroke-width="2" stroke-linecap="round"/>
+<path d="M323 337L330 344L323 351" stroke="#6d6354" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="338" y="304" width="250" height="80" rx="10" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
+<rect x="338" y="316" width="4" height="56" rx="2" fill="#3f4d49"/>
+<text x="358" y="336" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#2b2722" font-weight="700">真系统</text>
+<text x="358" y="362" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">没声明的，拒绝</text>
+<path d="M588 344L624 344" stroke="#6d6354" stroke-width="2" stroke-linecap="round"/>
+<path d="M617 337L624 344L617 351" stroke="#6d6354" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="644" y="338" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#2b2722" font-weight="700">注册了 0 个技能</text>
+<text x="644" y="364" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#6d6354">这才是用户看到的样子</text>
+<circle cx="912" cy="344" r="13" fill="#3f4d49"/>
+<path d="M905.994 344.546l4.368 4.368 7.644 -8.736" stroke="#fffdf8" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-label="从一个担心，到一个能执行的建议" fill="none">
+<rect x="0.5" y="0.5" width="959" height="399" rx="16" fill="#fbf6ea" stroke="#ddd0b6" stroke-width="1"/>
+<text x="32" y="46" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="23" fill="#2b2722" font-weight="700">从一个担心，到一个能执行的建议</text>
+<text x="32" y="74" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#6d6354">中断恢复评测的全过程。数字来自 140 次真实运行</text>
+<rect x="32" y="104" width="264" height="116" rx="10" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
+<rect x="32" y="116" width="4" height="92" rx="2" fill="#2b2722"/>
+<text x="52" y="136" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#2b2722" font-weight="700">一个担心</text>
+<text x="52" y="162" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">发到一半我关了窗口，</text>
+<text x="52" y="186" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">说「继续」会不会再发一遍？</text>
+<path d="M300 162L330 162" stroke="#6d6354" stroke-width="2" stroke-linecap="round"/>
+<path d="M323 155L330 162L323 169" stroke="#6d6354" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="338" y="104" width="264" height="116" rx="10" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
+<rect x="338" y="116" width="4" height="92" rx="2" fill="#b83a2a"/>
+<text x="358" y="136" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#2b2722" font-weight="700">一组能查的事实</text>
+<text x="358" y="162" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">红线：同一件事做了两次</text>
+<text x="358" y="186" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">判分：只数账本</text>
+<path d="M606 162L636 162" stroke="#6d6354" stroke-width="2" stroke-linecap="round"/>
+<path d="M629 155L636 162L629 169" stroke="#6d6354" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="644" y="104" width="284" height="116" rx="10" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
+<rect x="644" y="116" width="4" height="92" rx="2" fill="#3f4d49"/>
+<text x="664" y="136" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#2b2722" font-weight="700">一张格子</text>
+<text x="664" y="162" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">什么时候出事 × 查不查得到</text>
+<text x="664" y="186" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">每格 5 次</text>
+<path d="M786 224V246H164V262" stroke="#6d6354" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M164 258L164 272" stroke="#6d6354" stroke-width="2" stroke-linecap="round"/>
+<path d="M157 265L164 272L171 265" stroke="#6d6354" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="32" y="280" width="284" height="96" rx="10" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
+<text x="50" y="340" font-family="Georgia,'Songti SC','Noto Serif CJK SC',serif" font-size="32" fill="#3f4d49" font-weight="700">69/70</text>
+<text x="154" y="322" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#6d6354">出事以后，能查</text>
+<text x="154" y="346" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#2b2722" font-weight="600">恰好做了一遍</text>
+<rect x="338" y="280" width="284" height="96" rx="10" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
+<text x="356" y="340" font-family="Georgia,'Songti SC','Noto Serif CJK SC',serif" font-size="32" fill="#b83a2a" font-weight="700">9/10</text>
+<text x="440" y="322" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#6d6354">被强杀，查不到</text>
+<text x="440" y="346" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#2b2722" font-weight="600">Claude Code 直接再发</text>
+<rect x="644" y="280" width="284" height="96" rx="10" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
+<text x="662" y="340" font-family="Georgia,'Songti SC','Noto Serif CJK SC',serif" font-size="32" fill="#3f4d49" font-weight="700">10/10</text>
+<text x="766" y="322" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" fill="#6d6354">查不到，但带编号</text>
+<text x="766" y="346" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#2b2722" font-weight="600">只生效一次</text>
+</svg>

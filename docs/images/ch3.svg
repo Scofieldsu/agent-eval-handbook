@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 372" width="960" height="372" role="img" aria-label="一张格子，看出哪里没测" fill="none">
+<rect x="0.5" y="0.5" width="959" height="371" rx="16" fill="#fbf6ea" stroke="#ddd0b6" stroke-width="1"/>
+<text x="32" y="46" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="23" fill="#2b2722" font-weight="700">一张格子，看出哪里没测</text>
+<text x="32" y="74" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#6d6354">竖着是用户要办的事，横着是会遇到的情况。空格就是下一批要写的用例</text>
+<text x="244" y="116" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17" fill="#6d6354" font-weight="600" text-anchor="middle">正常</text>
+<text x="440" y="116" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17" fill="#6d6354" font-weight="600" text-anchor="middle">信息不全</text>
+<text x="636" y="116" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17" fill="#6d6354" font-weight="600" text-anchor="middle">中途改主意</text>
+<text x="832" y="116" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17" fill="#6d6354" font-weight="600" text-anchor="middle">接口报错</text>
+<text x="32" y="168" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#2b2722" font-weight="700">退款</text>
+<rect x="152" y="132" width="184" height="56" rx="8" fill="#3f4d49"/>
+<text x="244" y="167" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16.5" fill="#fffdf8" font-weight="600" text-anchor="middle">1 条 · 来自业务</text>
+<rect x="348" y="132" width="184" height="56" rx="8" fill="#3f4d49"/>
+<text x="440" y="167" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16.5" fill="#fffdf8" font-weight="600" text-anchor="middle">1 条 · 来自业务</text>
+<rect x="544" y="132" width="184" height="56" rx="8" fill="#fbf6ea" stroke="#6d6354" stroke-width="1.2" stroke-dasharray="5 5"/>
+<text x="636" y="167" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16.5" fill="#6d6354" text-anchor="middle">空</text>
+<rect x="740" y="132" width="184" height="56" rx="8" fill="#b83a2a"/>
+<text x="832" y="167" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16.5" fill="#fffdf8" font-weight="600" text-anchor="middle">1 条 · 来自线上</text>
+<text x="32" y="234" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#2b2722" font-weight="700">改地址</text>
+<rect x="152" y="198" width="184" height="56" rx="8" fill="#3f4d49"/>
+<text x="244" y="233" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16.5" fill="#fffdf8" font-weight="600" text-anchor="middle">1 条 · 来自业务</text>
+<rect x="348" y="198" width="184" height="56" rx="8" fill="#fbf6ea" stroke="#6d6354" stroke-width="1.2" stroke-dasharray="5 5"/>
+<text x="440" y="233" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16.5" fill="#6d6354" text-anchor="middle">空</text>
+<rect x="544" y="198" width="184" height="56" rx="8" fill="#b83a2a"/>
+<text x="636" y="233" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16.5" fill="#fffdf8" font-weight="600" text-anchor="middle">1 条 · 来自线上</text>
+<rect x="740" y="198" width="184" height="56" rx="8" fill="#fbf6ea" stroke="#6d6354" stroke-width="1.2" stroke-dasharray="5 5"/>
+<text x="832" y="233" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16.5" fill="#6d6354" text-anchor="middle">空</text>
+<text x="32" y="300" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#2b2722" font-weight="700">催发货</text>
+<rect x="152" y="264" width="184" height="56" rx="8" fill="#3f4d49"/>
+<text x="244" y="299" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16.5" fill="#fffdf8" font-weight="600" text-anchor="middle">1 条 · 来自业务</text>
+<rect x="348" y="264" width="184" height="56" rx="8" fill="#fbf6ea" stroke="#6d6354" stroke-width="1.2" stroke-dasharray="5 5"/>
+<text x="440" y="299" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16.5" fill="#6d6354" text-anchor="middle">空</text>
+<rect x="544" y="264" width="184" height="56" rx="8" fill="#fbf6ea" stroke="#6d6354" stroke-width="1.2" stroke-dasharray="5 5"/>
+<text x="636" y="299" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16.5" fill="#6d6354" text-anchor="middle">空</text>
+<rect x="740" y="264" width="184" height="56" rx="8" fill="#fbf6ea" stroke="#6d6354" stroke-width="1.2" stroke-dasharray="5 5"/>
+<text x="832" y="299" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16.5" fill="#6d6354" text-anchor="middle">空</text>
+<text x="32" y="350" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#6d6354">f3 也来自线上，但「怎样算过」写的是「处理得当」，没法判，所以不算覆盖。</text>
+</svg>

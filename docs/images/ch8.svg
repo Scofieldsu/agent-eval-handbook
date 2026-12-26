@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" width="960" height="330" role="img" aria-label="第一周：一个文件夹、一个脚本" fill="none">
+<rect x="0.5" y="0.5" width="959" height="329" rx="16" fill="#fbf6ea" stroke="#ddd0b6" stroke-width="1"/>
+<text x="32" y="46" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="23" fill="#2b2722" font-weight="700">第一周：一个文件夹、一个脚本</text>
+<text x="32" y="74" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#6d6354">不用先搭平台。周五要有一份能给人看的基线</text>
+<path d="M60 122L900 122" stroke="#2b2722" stroke-width="2" stroke-linecap="round"/>
+<circle cx="116" cy="122" r="9" fill="#2b2722"/>
+<text x="116" y="106" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17" fill="#2b2722" font-weight="700" text-anchor="middle">周一</text>
+<rect x="32" y="146" width="168" height="92" rx="10" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
+<text x="116" y="184" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#6d6354" text-anchor="middle">核对 3 个功能</text>
+<text x="116" y="212" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#6d6354" text-anchor="middle">定 3～5 条红线</text>
+<path d="M116 240L116 258" stroke="#6d6354" stroke-width="2" stroke-linecap="round"/>
+<path d="M109 251L116 258L123 251" stroke="#6d6354" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="32" y="264" width="168" height="40" rx="8" fill="#3f4d49"/>
+<text x="116" y="290" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17" fill="#fffdf8" font-weight="700" text-anchor="middle">红线清单</text>
+<circle cx="298" cy="122" r="9" fill="#2b2722"/>
+<text x="298" y="106" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17" fill="#2b2722" font-weight="700" text-anchor="middle">周二</text>
+<rect x="214" y="146" width="168" height="92" rx="10" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
+<text x="298" y="184" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#6d6354" text-anchor="middle">翻最近的反馈</text>
+<text x="298" y="212" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#6d6354" text-anchor="middle">挑 20 个真问题</text>
+<path d="M298 240L298 258" stroke="#6d6354" stroke-width="2" stroke-linecap="round"/>
+<path d="M291 251L298 258L305 251" stroke="#6d6354" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="214" y="264" width="168" height="40" rx="8" fill="#3f4d49"/>
+<text x="298" y="290" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17" fill="#fffdf8" font-weight="700" text-anchor="middle">20 条用例</text>
+<circle cx="480" cy="122" r="9" fill="#2b2722"/>
+<text x="480" y="106" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17" fill="#2b2722" font-weight="700" text-anchor="middle">周三</text>
+<rect x="396" y="146" width="168" height="92" rx="10" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
+<text x="480" y="184" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#6d6354" text-anchor="middle">会记账、会拒绝</text>
+<text x="480" y="212" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#6d6354" text-anchor="middle">会超时</text>
+<path d="M480 240L480 258" stroke="#6d6354" stroke-width="2" stroke-linecap="round"/>
+<path d="M473 251L480 258L487 251" stroke="#6d6354" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="396" y="264" width="168" height="40" rx="8" fill="#3f4d49"/>
+<text x="480" y="290" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17" fill="#fffdf8" font-weight="700" text-anchor="middle">假环境</text>
+<circle cx="662" cy="122" r="9" fill="#2b2722"/>
+<text x="662" y="106" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17" fill="#2b2722" font-weight="700" text-anchor="middle">周四</text>
+<rect x="578" y="146" width="168" height="92" rx="10" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
+<text x="662" y="184" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#6d6354" text-anchor="middle">先查红线</text>
+<text x="662" y="212" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#6d6354" text-anchor="middle">再查账本，再比说法</text>
+<path d="M662 240L662 258" stroke="#6d6354" stroke-width="2" stroke-linecap="round"/>
+<path d="M655 251L662 258L669 251" stroke="#6d6354" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="578" y="264" width="168" height="40" rx="8" fill="#3f4d49"/>
+<text x="662" y="290" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17" fill="#fffdf8" font-weight="700" text-anchor="middle">判分脚本</text>
+<circle cx="844" cy="122" r="9" fill="#b83a2a"/>
+<text x="844" y="106" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17" fill="#2b2722" font-weight="700" text-anchor="middle">周五</text>
+<rect x="760" y="146" width="168" height="92" rx="10" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
+<text x="844" y="184" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#6d6354" text-anchor="middle">每条跑 3 次</text>
+<text x="844" y="212" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#6d6354" text-anchor="middle">看失败的过程</text>
+<path d="M844 240L844 258" stroke="#6d6354" stroke-width="2" stroke-linecap="round"/>
+<path d="M837 251L844 258L851 251" stroke="#6d6354" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="760" y="264" width="168" height="40" rx="8" fill="#b83a2a"/>
+<text x="844" y="290" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17" fill="#fffdf8" font-weight="700" text-anchor="middle">第一份基线</text>
+</svg>

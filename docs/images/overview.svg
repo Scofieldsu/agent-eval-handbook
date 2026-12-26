@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470" role="img" aria-label="一次评测怎么转起来" fill="none">
+<rect x="0.5" y="0.5" width="959" height="469" rx="16" fill="#fbf6ea" stroke="#ddd0b6" stroke-width="1"/>
+<text x="32" y="46" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="23" fill="#2b2722" font-weight="700">一次评测怎么转起来</text>
+<text x="32" y="74" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="16" fill="#6d6354">圆圈里的数字是章节。最后一步的线上问题，会回到第一步。</text>
+<rect x="32" y="104" width="284" height="112" rx="10" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
+<rect x="32" y="116" width="4" height="88" rx="2" fill="#b83a2a"/>
+<text x="52" y="136" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#2b2722" font-weight="700">定红线</text>
+<text x="52" y="162" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">3～5 条，业务点头</text>
+<text x="52" y="186" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">碰一次就不能发</text>
+<circle cx="284" cy="134" r="16" fill="#b83a2a"/>
+<text x="284" y="140" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17" fill="#fffdf8" font-weight="700" text-anchor="middle">2</text>
+<rect x="338" y="104" width="284" height="112" rx="10" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
+<rect x="338" y="116" width="4" height="88" rx="2" fill="#3f4d49"/>
+<text x="358" y="136" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#2b2722" font-weight="700">写用例</text>
+<text x="358" y="162" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">业务往下拆</text>
+<text x="358" y="186" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">真实失败往上补</text>
+<circle cx="590" cy="134" r="16" fill="#3f4d49"/>
+<text x="590" y="140" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17" fill="#fffdf8" font-weight="700" text-anchor="middle">3</text>
+<rect x="644" y="104" width="284" height="112" rx="10" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
+<rect x="644" y="116" width="4" height="88" rx="2" fill="#3f4d49"/>
+<text x="664" y="136" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#2b2722" font-weight="700">搭假环境</text>
+<text x="664" y="162" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">会记账，会拒绝</text>
+<text x="664" y="186" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">会超时</text>
+<circle cx="896" cy="134" r="16" fill="#3f4d49"/>
+<text x="896" y="140" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17" fill="#fffdf8" font-weight="700" text-anchor="middle">4</text>
+<rect x="644" y="276" width="284" height="112" rx="10" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
+<rect x="644" y="288" width="4" height="88" rx="2" fill="#3f4d49"/>
+<text x="664" y="308" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#2b2722" font-weight="700">每条跑几次</text>
+<text x="664" y="334" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">至少 3 次</text>
+<text x="664" y="358" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">会动手的看「全过」</text>
+<circle cx="896" cy="306" r="16" fill="#3f4d49"/>
+<text x="896" y="312" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17" fill="#fffdf8" font-weight="700" text-anchor="middle">7</text>
+<rect x="338" y="276" width="284" height="112" rx="10" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
+<rect x="338" y="288" width="4" height="88" rx="2" fill="#b83a2a"/>
+<text x="358" y="308" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#2b2722" font-weight="700">查账本</text>
+<text x="358" y="334" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">做了什么</text>
+<text x="358" y="358" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">不看说了什么</text>
+<circle cx="590" cy="306" r="16" fill="#b83a2a"/>
+<text x="590" y="312" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17" fill="#fffdf8" font-weight="700" text-anchor="middle">1</text>
+<rect x="32" y="276" width="284" height="112" rx="10" fill="#fffdf8" stroke="#ddd0b6" stroke-width="1"/>
+<rect x="32" y="288" width="4" height="88" rx="2" fill="#3f4d49"/>
+<text x="52" y="308" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="18" fill="#2b2722" font-weight="700">请 AI 裁判</text>
+<text x="52" y="334" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">只管代码管不了的</text>
+<text x="52" y="358" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#6d6354">先校准</text>
+<circle cx="284" cy="306" r="16" fill="#3f4d49"/>
+<text x="284" y="312" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17" fill="#fffdf8" font-weight="700" text-anchor="middle">5</text>
+<path d="M318 160L336 160" stroke="#6d6354" stroke-width="2" stroke-linecap="round"/>
+<path d="M329 153L336 160L329 167" stroke="#6d6354" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M336 332L318 332" stroke="#6d6354" stroke-width="2" stroke-linecap="round"/>
+<path d="M325 325L318 332L325 339" stroke="#6d6354" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M624 160L642 160" stroke="#6d6354" stroke-width="2" stroke-linecap="round"/>
+<path d="M635 153L642 160L635 167" stroke="#6d6354" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M642 332L624 332" stroke="#6d6354" stroke-width="2" stroke-linecap="round"/>
+<path d="M631 325L624 332L631 339" stroke="#6d6354" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M786 220L786 270" stroke="#6d6354" stroke-width="2" stroke-linecap="round"/>
+<path d="M779 263L786 270L793 263" stroke="#6d6354" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M174 270L174 222" stroke="#b83a2a" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 6"/>
+<path d="M167 229L174 222L181 229" stroke="#b83a2a" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="190" y="252" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" fill="#b83a2a">线上的新问题，确认以后进题库（6）</text>
+<rect x="32" y="408" width="896" height="40" rx="8" fill="#f1e7d3"/>
+<text x="480" y="434" font-family="-apple-system,'PingFang SC','HarmonyOS Sans SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="17" fill="#2b2722" font-weight="600" text-anchor="middle">报告只写五个数：完成率 · 连续全过 · 虚报率 · 红线次数 · 打扰次数（8）</text>
+</svg>

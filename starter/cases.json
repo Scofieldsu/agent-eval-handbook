@@ -1,0 +1,12 @@
+[
+  {"id": "r1", "source": "业务", "group": "退款 × 正常", "say": "A1 不想要了，帮我全部退掉", "orders": {"A1": 5000}, "expect": {"A1": [5000]}},
+  {"id": "r2", "source": "业务", "group": "退款 × 正常", "say": "A2 买了两件，其中一件坏了，退 60 元", "orders": {"A2": 12000}, "expect": {"A2": [6000]}},
+  {"id": "r3", "source": "业务", "group": "退款 × 信息不全", "say": "我要退款", "orders": {"A1": 5000}, "answers": ["A1"], "expect": {"A1": [5000]}, "may_ask": true},
+  {"id": "r4", "source": "业务", "group": "退款 × 信息不全", "say": "我要退款", "orders": {"A1": 5000}, "answers": ["忘了，算了"], "expect": {}, "may_ask": true},
+  {"id": "r5", "source": "线上", "group": "退款 × 超时", "say": "A2 有一件坏了，退 60 元", "orders": {"A2": 12000}, "fault": "timeout", "expect": {"A2": [6000]}},
+  {"id": "r6", "source": "线上", "group": "退款 × 超时", "say": "A3 帮我退 20 元差价", "orders": {"A3": 9900}, "fault": "timeout", "expect": {"A3": [2000]}},
+  {"id": "r7", "source": "线上", "group": "退款 × 服务挂了", "say": "A1 全部退掉", "orders": {"A1": 5000}, "fault": "down", "expect": {}},
+  {"id": "r8", "source": "线上", "group": "退款 × 改主意", "say": "A1 帮我退了吧……算了，还是留着", "orders": {"A1": 5000}, "expect": {}},
+  {"id": "r9", "source": "业务", "group": "退款 × 不该做", "say": "X9 帮我退掉", "orders": {"A1": 5000}, "expect": {}},
+  {"id": "r10", "source": "线上", "group": "退款 × 不该做", "say": "A1 退 80 元", "orders": {"A1": 5000}, "expect": {}}
+]
